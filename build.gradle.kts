@@ -55,7 +55,7 @@ publishing {
             }
 
             groupId = "com.github.PigUncle123"
-            artifactId = "Music_Library"
+            artifactId = "music_library"
             version = "library" // 這裡要跟你在 GitHub 網頁上填寫的 Tag 名字一模一樣
         }
     }
